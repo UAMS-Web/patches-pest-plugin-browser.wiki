@@ -1,15 +1,15 @@
-`uams-web/patches-pest-plugin-browser` carries the patches that UAMS-Web repositories apply to [`pestphp/pest-plugin-browser`](https://github.com/pestphp/pest-plugin-browser) through [`cweagans/composer-patches`](https://github.com/cweagans/composer-patches) 2.x. A consumer requires this one package instead of keeping its own copy of each patch, so a patch changes once and retires everywhere in one release.
+`uams-web/patches-pest-plugin-browser` carried the patches that UAMS-Web repositories applied to [`pestphp/pest-plugin-browser`](https://github.com/pestphp/pest-plugin-browser) through [`cweagans/composer-patches`](https://github.com/cweagans/composer-patches) 2.x.
 
-This wiki holds the documentation: a walkthrough, task guides, troubleshooting and the reference. The [README](https://github.com/UAMS-Web/patches-pest-plugin-browser#readme) keeps the overview and installation.
+**Every patch is retired.** `pest-plugin-browser` 5.3.0 carries all three fixes, so from v1.1.0 the package ships no patches. A consumer removes it, as the [README](https://github.com/UAMS-Web/patches-pest-plugin-browser#remove-it-from-a-consumer) describes.
 
 ## Getting started
 
-*   [Installation (README)](https://github.com/UAMS-Web/patches-pest-plugin-browser#install): add the package to a consumer's `composer.json`.
-*   [Verifying the patch set](Verifying-the-patch-set): apply every patch to the pinned upstream release by hand and confirm the set is sound.
+*   [Removing the package (README)](https://github.com/UAMS-Web/patches-pest-plugin-browser#remove-it-from-a-consumer): take it out of a consumer's `composer.json`.
+*   [Verifying the patch set](Verifying-the-patch-set): what there is to verify now that the set is empty.
 
 ## Guides
 
-*   [Updating a consumer](Updating-a-consumer): move a consumer to a new release of this package.
+*   [Updating a consumer](Updating-a-consumer): move a consumer off the package.
 *   [Changing a patch](Changing-a-patch): edit, add or reorder a patch and release the change.
 *   [Retiring a patch](Retiring-a-patch): drop a patch once an upstream release carries its fix.
 
@@ -19,7 +19,7 @@ This wiki holds the documentation: a walkthrough, task guides, troubleshooting a
 
 ## Reference
 
-*   [Patches](Patches): each patch, the files it changes, its tracking ticket and when it retires.
+*   [Patches](Patches): each retired patch, the upstream change that replaced it and its tracking ticket.
 *   [Versioning](Versioning): which change makes a patch, minor or major release.
 *   [Upstream watches](Upstream-watches): the daily workflow that reports when an upstream fix moves.
 
